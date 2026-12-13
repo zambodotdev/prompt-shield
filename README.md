@@ -2,7 +2,7 @@
 
 # zambo-prompt-shield
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 Prompt injection & jailbreak detection for AI applications.
 
@@ -156,4 +156,4 @@ npm install zambo-prompt-shield
 ```
 
 Add Zambo to your AI in one URL and start the 72-hour free trial, no card, no account: https://zambo.dev/add/
-Free trial: verify an email, receive a private access key, and the 72 hours start after the first successful work tool. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
